@@ -258,9 +258,26 @@ footer {
   /*  height: 50px;*/
 }
 
+.social-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+}
+
+.social-icons .back-arrow {
+  display: block;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 60;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 .social-icons a {
-  display: inline-block;
-  margin-right: 10px;
+  display: flex;
+  text-decoration: none;
   color: #888;
 }
 
